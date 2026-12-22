@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic Reddit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+<h1>reddit</h1>
+<label>Search Reddit <input type="search" placeholder="Search communities"></label>
+<nav class="links">
+<a href="index.html">Home</a>
+<a href="#posts">Popular</a>
+<a href="#profile">Profile</a>
+<a href="connect.html">Connect With Me</a>
+</nav>
+</header>
+<hr>
+<main class="layout">
+<aside class="sidebar">
+<h2>Communities</h2>
+<ul><li><a href="#tech">r/technology</a></li><li><a href="#coding">r/programming</a></li><li><a href="#music">r/music</a></li></ul>
+</aside>
+<section class="feed">
+<h2 id="posts">Home Feed</h2>
+<article class="post" id="tech">
+<p>r/technology | u/student</p>
+<h3>What is the future of AI?</h3>
+<p>Let us discuss new developments in artificial intelligence.</p>
+<p>24 votes | Comments</p>
+</article>
+<hr>
+<article class="post" id="coding">
+<p>r/programming | u/student</p>
+<h3>Learning frontend development</h3>
+<p>I started learning HTML and CSS today.</p>
+<p>15 votes | Comments</p>
+</article>
+<hr>
+<article class="post" id="music">
+<p>r/music | u/student</p>
+<h3>Favourite music genres</h3>
+<p>What kind of music do you enjoy listening to?</p>
+<p>12 votes | Comments</p>
+</article>
+<hr>
+
+</section>
+<aside class="sidebar">
+<h2 id="profile">My Profile</h2>
+<div class="profile"><img src="avatar.svg" width="60" height="60" alt="Profile avatar"><p>u/student</p></div>
+<p>Bio: Engineering student and technology enthusiast.</p>
+<h3>Interests</h3><ul><li>Technology</li><li>Programming</li><li>Music</li></ul>
+</aside>
+</main>
+<hr>
+<footer class="bottom">
+<p>Reddit-inspired frontend lab project</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
