@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect With Me</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+<h1><a class="brand" href="index.html">reddit</a></h1>
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+<nav class="links" id="navigation">
+<a href="index.html">Home</a>
+<a href="connect.html" aria-current="page">Connect With Me</a>
+</nav>
+</header>
+<main class="contact-main"><section class="contact-page">
+<div class="page-heading"><p class="eyebrow">LET'S TALK</p><h2>Connect With Me</h2><p>Share a little about yourself and what you would like to discuss.</p></div>
+<form>
+<fieldset><legend>Personal Details</legend>
+<div class="field"><label for="name">Full Name</label><input id="name" name="name" type="text" required></div><div class="field"><label for="dob">Date of Birth</label><input id="dob" name="dob" type="date"></div><p>Gender</p><div class="choices"><label><input type="radio" name="gender" value="Female"> Female</label><label><input type="radio" name="gender" value="Male"> Male</label><label><input type="radio" name="gender" value="Other"> Other</label><label><input type="radio" name="gender" value="Prefer not to say"> Prefer not to say</label></div>
+</fieldset>
+<fieldset><legend>Contact Information</legend>
+<div class="field"><label for="email">Email Address</label><input id="email" name="email" type="email" required></div><div class="field"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel"></div><div class="field"><label for="city">City</label><input id="city" name="city" type="text"></div><div class="field"><label for="address">Address</label><textarea id="address" name="address" rows="2"></textarea></div>
+</fieldset>
+<fieldset><legend>Professional / Academic Details</legend>
+<div class="field"><label for="institution">Institution / Organization</label><input id="institution" name="institution" type="text"></div><div class="field"><label for="designation">Designation</label><input id="designation" name="designation" type="text"></div><div class="field"><label for="study">Area of Study</label><input id="study" name="study" type="text"></div>
+</fieldset>
+<fieldset><legend>Interests</legend>
+<p>Areas of Interest</p><div class="choices"><label><input type="checkbox" name="interests" value="Technology"> Technology</label><label><input type="checkbox" name="interests" value="Sports"> Sports</label><label><input type="checkbox" name="interests" value="Music"> Music</label><label><input type="checkbox" name="interests" value="Art"> Art</label></div><div class="field"><label for="skills">Skills</label><input id="skills" name="skills" type="text"></div>
+</fieldset>
+<fieldset><legend>Purpose of Contact</legend>
+<div class="field"><label for="purpose">Purpose</label><select id="purpose" name="purpose"><option>Collaboration</option><option>Project Discussion</option><option>Networking</option><option>General Enquiry</option></select></div>
+</fieldset>
+<fieldset><legend>Additional Information</legend>
+<div class="field"><label for="message">Message or Introduction</label><textarea id="message" name="message" rows="4"></textarea></div>
+</fieldset>
+<button type="submit">Submit</button> <button type="reset">Reset</button></form></section></main><footer class="bottom">Reddit-inspired frontend lab project</footer>
+<script src="script.js"></script>
+</body>
+</html>
