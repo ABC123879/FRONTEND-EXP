@@ -1,0 +1,11 @@
+body { margin: 0; }
+.top { display: flex; align-items: center; justify-content: space-between; padding: 16px; gap: 20px; }
+.links { display: flex; gap: 16px; }
+.layout { display: grid; grid-template-columns: 1fr 3fr 1.5fr; gap: 24px; padding: 20px; }
+.post { padding: 12px; margin-bottom: 16px; }
+.profile { display: flex; align-items: center; gap: 12px; }
+.bottom { padding: 20px; }
+form { width: 80%; margin: 20px auto; }
+fieldset { margin-bottom: 16px; padding: 16px; }
+.field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+.choices { display: flex; gap: 12px; flex-wrap: wrap; }
