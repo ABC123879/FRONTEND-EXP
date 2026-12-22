@@ -1,0 +1,6 @@
+HEADER: Reddit | Search | Navigation
+------------------------------------------------
+Communities | Home Feed / Posts | My Profile
+            |                   | Interests
+------------------------------------------------
+FOOTER
