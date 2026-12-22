@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reddit-inspired Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1><a class="brand" href="index.html">reddit<span>.</span></a></h1>
+    <label class="search">
+      <span class="sr-only">Search Reddit</span>
+      <input type="search" placeholder="Search communities and posts">
+    </label>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+    <nav class="links" id="navigation" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="#posts">Popular</a>
+      <a href="#profile">Profile</a>
+      <a href="connect.html">Connect</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar left-sidebar">
+      <h2>Discover</h2>
+      <nav aria-label="Feed navigation">
+        <ul class="side-links">
+          <li><a class="selected" href="#posts"><span aria-hidden="true">⌂</span> Home</a></li>
+          <li><a href="#popular"><span aria-hidden="true">↗</span> Popular</a></li>
+          <li><a href="#communities"><span aria-hidden="true">◎</span> Communities</a></li>
+        </ul>
+      </nav>
+      <hr>
+      <h2 id="communities">Your communities</h2>
+      <ul class="community-list">
+        <li><a href="#tech"><span class="community-icon tech-icon">t</span> r/technology</a></li>
+        <li><a href="#coding"><span class="community-icon code-icon">&lt;/&gt;</span> r/programming</a></li>
+        <li><a href="#music"><span class="community-icon music-icon">♫</span> r/music</a></li>
+      </ul>
+      <a class="sidebar-more" href="dashboard.html">View your dashboard <span aria-hidden="true">→</span></a>
+    </aside>
+
+    <section class="feed" aria-labelledby="posts">
+      <div class="page-heading">
+        <p class="eyebrow">YOUR FRONT PAGE</p>
+        <h2 id="posts">Home</h2>
+        <p>See what's happening in your communities.</p>
+      </div>
+
+      <button class="create-post-button" id="showComposer" type="button">
+        <span class="create-avatar" aria-hidden="true">u</span>
+        <span>Create a post</span>
+        <span class="create-action" aria-hidden="true">＋</span>
+      </button>
+      <form class="composer" id="postForm" hidden>
+        <div class="composer-heading">
+          <h3>Create a post</h3>
+          <button class="close-composer" id="closeComposer" type="button" aria-label="Close post composer">×</button>
+        </div>
+        <label for="postCommunity">Community</label>
+        <select id="postCommunity" name="community" required>
+          <option value="r/technology">r/technology</option>
+          <option value="r/programming">r/programming</option>
+          <option value="r/music">r/music</option>
+        </select>
+        <label for="postTitle">Title</label>
+        <input id="postTitle" name="title" type="text" maxlength="160" placeholder="An interesting title" required>
+        <label for="postBody">Text</label>
+        <textarea id="postBody" name="body" rows="4" placeholder="What would you like to share?" required></textarea>
+        <button class="primary-button" type="submit">Post</button>
+      </form>
+
+      <div class="feed-toolbar" id="popular">
+        <span>Sort by</span>
+        <button class="sort-button active" type="button" data-sort="hot" aria-pressed="true">⌁ Hot</button>
+        <button class="sort-button" type="button" data-sort="new" aria-pressed="false">◷ New</button>
+        <button class="sort-button" type="button" data-sort="top" aria-pressed="false">↑ Top</button>
+      </div>
+
+      <div class="posts" id="postList">
+        <article class="post" id="tech" data-score="24" data-created="3">
+          <div class="post-meta">
+            <span class="community-icon tech-icon" aria-hidden="true">t</span>
+            <div><a class="community-name" href="#tech">r/technology</a><span class="post-byline">Posted by u/student · 2 hr. ago</span></div>
+            <button class="join-button" type="button" data-community="r/technology" aria-pressed="false">Join</button>
+          </div>
+          <span class="flair">Technology</span>
+          <h3>What is the future of AI?</h3>
+          <p>Let us discuss new developments in artificial intelligence. Which recent breakthrough do you think will have the biggest impact?</p>
+          <div class="post-media ai-media" role="img" aria-label="Abstract illustration representing artificial intelligence">
+            <span>Ideas shape the future.</span><strong>AI / NEXT</strong>
+          </div>
+          <div class="actions">
+            <div class="vote-group"><button class="vote" data-change="1" aria-label="Upvote">▲</button><span class="count">24</span><button class="vote" data-change="-1" aria-label="Downvote">▼</button></div>
+            <button class="comment" type="button" aria-expanded="false">▤ <span>Comments</span></button>
+            <button class="save-post" type="button" aria-pressed="false">♧ <span>Save</span></button>
+          </div>
+          <div class="comments" hidden><label>Join the discussion<input type="text" placeholder="Write a comment"></label><button class="add-comment" type="button">Comment</button><ul></ul></div>
+        </article>
+
+        <article class="post" id="coding" data-score="15" data-created="2">
+          <div class="post-meta">
+            <span class="community-icon code-icon" aria-hidden="true">&lt;/&gt;</span>
+            <div><a class="community-name" href="#coding">r/programming</a><span class="post-byline">Posted by u/student · 5 hr. ago</span></div>
+            <button class="join-button" type="button" data-community="r/programming" aria-pressed="false">Join</button>
+          </div>
+          <span class="flair">Learning</span>
+          <h3>Learning frontend development</h3>
+          <p>I started learning HTML and CSS today. What was the first project that made things click for you?</p>
+          <div class="code-preview"><span>&lt;main&gt;</span><br>&nbsp;&nbsp;Building something new<br><span>&lt;/main&gt;</span></div>
+          <div class="actions">
+            <div class="vote-group"><button class="vote" data-change="1" aria-label="Upvote">▲</button><span class="count">15</span><button class="vote" data-change="-1" aria-label="Downvote">▼</button></div>
+            <button class="comment" type="button" aria-expanded="false">▤ <span>Comments</span></button>
+            <button class="save-post" type="button" aria-pressed="false">♧ <span>Save</span></button>
+          </div>
+          <div class="comments" hidden><label>Join the discussion<input type="text" placeholder="Write a comment"></label><button class="add-comment" type="button">Comment</button><ul></ul></div>
+        </article>
+
+        <article class="post" id="music" data-score="12" data-created="1">
+          <div class="post-meta">
+            <span class="community-icon music-icon" aria-hidden="true">♫</span>
+            <div><a class="community-name" href="#music">r/music</a><span class="post-byline">Posted by u/student · 1 day ago</span></div>
+            <button class="join-button" type="button" data-community="r/music" aria-pressed="false">Join</button>
+          </div>
+          <span class="flair">Discussion</span>
+          <h3>Favourite music genres</h3>
+          <p>What kind of music do you enjoy listening to? Share an album you think everyone should hear.</p>
+          <div class="actions">
+            <div class="vote-group"><button class="vote" data-change="1" aria-label="Upvote">▲</button><span class="count">12</span><button class="vote" data-change="-1" aria-label="Downvote">▼</button></div>
+            <button class="comment" type="button" aria-expanded="false">▤ <span>Comments</span></button>
+            <button class="save-post" type="button" aria-pressed="false">♧ <span>Save</span></button>
+          </div>
+          <div class="comments" hidden><label>Join the discussion<input type="text" placeholder="Write a comment"></label><button class="add-comment" type="button">Comment</button><ul></ul></div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="sidebar right-sidebar">
+      <section class="profile-card" id="profile">
+        <h2>Your profile</h2>
+        <div class="profile"><img src="avatar.svg" width="56" height="56" alt="Profile avatar"><div><strong>u/student</strong><span>Member since 2024</span></div></div>
+        <p>Engineering student and technology enthusiast.</p>
+        <div class="profile-stats"><div><strong>51</strong><span>Karma</span></div><div><strong>3</strong><span>Communities</span></div></div>
+        <a class="sidebar-more" href="dashboard.html">View dashboard <span aria-hidden="true">→</span></a>
+      </section>
+      <section class="trending-card">
+        <h2>Popular communities</h2>
+        <div class="trending-community"><span class="community-icon tech-icon">t</span><div><strong>r/technology</strong><small>Tech news & discussion</small></div><button class="join-button" type="button" data-community="r/technology" aria-pressed="false">Join</button></div>
+        <div class="trending-community"><span class="community-icon code-icon">&lt;/&gt;</span><div><strong>r/programming</strong><small>Code and creativity</small></div><button class="join-button" type="button" data-community="r/programming" aria-pressed="false">Join</button></div>
+        <div class="trending-community"><span class="community-icon music-icon">♫</span><div><strong>r/music</strong><small>All things music</small></div><button class="join-button" type="button" data-community="r/music" aria-pressed="false">Join</button></div>
+        <a class="sidebar-more" href="#communities">See all communities <span aria-hidden="true">→</span></a>
+      </section>
+      <p class="about-note">Reddit-inspired frontend lab project · <a href="connect.html">Contact</a></p>
+    </aside>
+  </main>
+
+  <footer class="bottom"><p>Reddit-inspired frontend lab project</p></footer>
+
+  <template id="postTemplate">
+    <article class="post" data-score="0" data-created="0">
+      <div class="post-meta"><span class="community-icon"></span><div><a class="community-name" href="#posts"></a><span class="post-byline">Posted by u/student · just now</span></div><button class="join-button" type="button" aria-pressed="false">Join</button></div>
+      <span class="flair">New</span>
+      <h3></h3>
+      <p class="post-body"></p>
+      <div class="actions"><div class="vote-group"><button class="vote" data-change="1" aria-label="Upvote">▲</button><span class="count">0</span><button class="vote" data-change="-1" aria-label="Downvote">▼</button></div><button class="comment" type="button" aria-expanded="false">▤ <span>Comments</span></button><button class="save-post" type="button" aria-pressed="false">♧ <span>Save</span></button></div>
+      <div class="comments" hidden><label>Join the discussion<input type="text" placeholder="Write a comment"></label><button class="add-comment" type="button">Comment</button><ul></ul></div>
+    </article>
+  </template>
+  <script src="script.js"></script>
+</body>
+</html>
