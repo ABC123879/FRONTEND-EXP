@@ -1,0 +1,7 @@
+body { margin: 0; }
+.top { display: flex; align-items: center; justify-content: space-between; padding: 16px; gap: 20px; }
+.links { display: flex; gap: 16px; }
+.layout { display: grid; grid-template-columns: 1fr 3fr 1.5fr; gap: 24px; padding: 20px; }
+.post { padding: 12px; margin-bottom: 16px; }
+.profile { display: flex; align-items: center; gap: 12px; }
+.bottom { padding: 20px; }
